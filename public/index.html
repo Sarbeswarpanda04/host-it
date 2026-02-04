@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Static Site Uploader</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Host Your Static Website</h1>
+        <p>Upload HTML, CSS, JS, and other static files. Get a shareable URL instantly.</p>
+      </header>
+
+      <section class="card">
+        <form id="uploadForm">
+          <label for="siteName">Site URL name</label>
+          <div class="input-row">
+            <span class="prefix" id="urlPrefix">https://example.com/sites/</span>
+            <input
+              id="siteName"
+              name="siteName"
+              type="text"
+              placeholder="my-site"
+              required
+              pattern="[a-zA-Z0-9-_]+"
+              autocomplete="off"
+            />
+          </div>
+          <p class="helper">Only letters, numbers, dash, and underscore.</p>
+
+          <label for="files">Select files</label>
+          <input id="files" name="files" type="file" multiple required />
+
+          <button type="submit">Upload</button>
+        </form>
+      </section>
+
+      <dialog id="resultDialog" class="dialog">
+        <h2>Your site is ready</h2>
+        <p>Access your website at:</p>
+        <div class="dialog-row">
+          <input id="resultUrl" type="text" readonly />
+          <button id="copyBtn" type="button">Copy</button>
+        </div>
+        <div class="dialog-actions">
+          <button id="openBtn" type="button">Open</button>
+          <button id="closeBtn" type="button">Close</button>
+        </div>
+      </dialog>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

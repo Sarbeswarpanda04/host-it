@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gamify - Play. Compete. Level Up.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="#top">
+        <img src="Gamify.gif" alt="Gamify" class="logo-img" />
+        <span>Gamify</span>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div id="nav-links" class="nav-links">
+        <a href="#games">Games</a>
+        <a href="#tournaments">Tournaments</a>
+        <a href="#features">Features</a>
+        <a href="#community">Community</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn ghost">Sign In</button>
+        <button class="btn primary">Get Started</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">All-in-one gaming platform</p>
+        <h1>Play, stream, and compete in the <span>next‑gen</span> arcade.</h1>
+        <p class="hero-sub">
+          Discover 120+ instant-play titles, climb competitive ladders, and unlock
+          exclusive rewards across every device.
+        </p>
+        <div class="hero-actions">
+          <button class="btn primary">Explore Games</button>
+          <button class="btn ghost">Watch Trailer</button>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <h3>12M+</h3>
+            <p>Active players</p>
+          </div>
+          <div>
+            <h3>120+</h3>
+            <p>Instant games</p>
+          </div>
+          <div>
+            <h3>4.9★</h3>
+            <p>Average rating</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live-pill">LIVE NOW</div>
+        <h4>Neon Drift Championship</h4>
+        <p>Join 4,512 players • Prize pool $25,000</p>
+        <button class="btn glow">Join Tournament</button>
+        <div class="card-progress">
+          <span>Next match starts in</span>
+          <div class="timer">
+            <div><strong>01</strong><small>H</small></div>
+            <div><strong>34</strong><small>M</small></div>
+            <div><strong>22</strong><small>S</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="feature-strip">
+      <div class="feature">
+        <h5>Cloud Sync</h5>
+        <p>Continue any game instantly across devices.</p>
+      </div>
+      <div class="feature">
+        <h5>Party Voice</h5>
+        <p>Crystal‑clear audio with ultra‑low latency.</p>
+      </div>
+      <div class="feature">
+        <h5>Creator Hub</h5>
+        <p>Stream, clip, and share in one tap.</p>
+      </div>
+    </section>
+
+    <section id="games" class="games-section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Trending now</p>
+          <h2>Pick your next challenge</h2>
+        </div>
+        <div class="search">
+          <input id="game-search" type="text" placeholder="Search games" aria-label="Search games" />
+          <button id="clear-search" class="btn ghost">Clear</button>
+        </div>
+      </div>
+
+      <div class="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="action">Action</button>
+        <button class="chip" data-filter="strategy">Strategy</button>
+        <button class="chip" data-filter="racing">Racing</button>
+        <button class="chip" data-filter="sports">Sports</button>
+        <button class="chip" data-filter="arcade">Arcade</button>
+      </div>
+
+      <div class="games-grid" id="games-grid">
+        <article class="game-card" data-genre="racing" data-title="Neon Drift">
+          <div class="game-thumb thumb-1"></div>
+          <div class="game-info">
+            <h3>Neon Drift</h3>
+            <p>High‑speed racing through cyber cities.</p>
+            <div class="game-meta">
+              <span>Racing</span>
+              <span>★ 4.8</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="action" data-title="Vortex Raid">
+          <div class="game-thumb thumb-2"></div>
+          <div class="game-info">
+            <h3>Vortex Raid</h3>
+            <p>Co‑op shooter with dynamic raids.</p>
+            <div class="game-meta">
+              <span>Action</span>
+              <span>★ 4.7</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="strategy" data-title="Skyforge Tactics">
+          <div class="game-thumb thumb-3"></div>
+          <div class="game-info">
+            <h3>Skyforge Tactics</h3>
+            <p>Build fleets and conquer galaxies.</p>
+            <div class="game-meta">
+              <span>Strategy</span>
+              <span>★ 4.9</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="arcade" data-title="Pulse Runner">
+          <div class="game-thumb thumb-4"></div>
+          <div class="game-info">
+            <h3>Pulse Runner</h3>
+            <p>Endless rhythm arcade challenges.</p>
+            <div class="game-meta">
+              <span>Arcade</span>
+              <span>★ 4.6</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="sports" data-title="Aero Strikers">
+          <div class="game-thumb thumb-5"></div>
+          <div class="game-info">
+            <h3>Aero Strikers</h3>
+            <p>Gravity‑defying arena sports.</p>
+            <div class="game-meta">
+              <span>Sports</span>
+              <span>★ 4.5</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="action" data-title="Shadow Arena">
+          <div class="game-thumb thumb-6"></div>
+          <div class="game-info">
+            <h3>Shadow Arena</h3>
+            <p>Hero brawler with ranked ladders.</p>
+            <div class="game-meta">
+              <span>Action</span>
+              <span>★ 4.8</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="strategy" data-title="Quantum Forge">
+          <div class="game-thumb thumb-7"></div>
+          <div class="game-info">
+            <h3>Quantum Forge</h3>
+            <p>Turn‑based mech strategy battles.</p>
+            <div class="game-meta">
+              <span>Strategy</span>
+              <span>★ 4.7</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="racing" data-title="Turbo Core">
+          <div class="game-thumb thumb-8"></div>
+          <div class="game-info">
+            <h3>Turbo Core</h3>
+            <p>Drift circuits with global rivals.</p>
+            <div class="game-meta">
+              <span>Racing</span>
+              <span>★ 4.6</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="arcade" data-title="Byte Jump">
+          <div class="game-thumb thumb-9"></div>
+          <div class="game-info">
+            <h3>Byte Jump</h3>
+            <p>Retro platforming with neon skins.</p>
+            <div class="game-meta">
+              <span>Arcade</span>
+              <span>★ 4.4</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="sports" data-title="Nova League">
+          <div class="game-thumb thumb-10"></div>
+          <div class="game-info">
+            <h3>Nova League</h3>
+            <p>Team matches with futuristic arenas.</p>
+            <div class="game-meta">
+              <span>Sports</span>
+              <span>★ 4.7</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="action" data-title="Holo Siege">
+          <div class="game-thumb thumb-11"></div>
+          <div class="game-info">
+            <h3>Holo Siege</h3>
+            <p>Squad tactics in holographic wars.</p>
+            <div class="game-meta">
+              <span>Action</span>
+              <span>★ 4.5</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+        <article class="game-card" data-genre="strategy" data-title="Citadel Prime">
+          <div class="game-thumb thumb-12"></div>
+          <div class="game-info">
+            <h3>Citadel Prime</h3>
+            <p>Empire management with live events.</p>
+            <div class="game-meta">
+              <span>Strategy</span>
+              <span>★ 4.8</span>
+            </div>
+            <button class="btn primary small">Play</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tournaments" class="cta">
+      <div>
+        <h2>Host tournaments in minutes</h2>
+        <p>Create brackets, invite squads, and stream live with built‑in moderation tools.</p>
+      </div>
+      <button class="btn primary">Start a Tournament</button>
+    </section>
+
+    <section id="community" class="community">
+      <div class="community-card">
+        <h3>Community-powered rewards</h3>
+        <p>Earn XP, badges, and exclusive skins by joining squads and completing quests.</p>
+        <button class="btn ghost">Join the Squad</button>
+      </div>
+      <div class="community-grid">
+        <div class="community-item">
+          <h4>Live Chats</h4>
+          <p>Talk in real time with your team.</p>
+        </div>
+        <div class="community-item">
+          <h4>Weekly Drops</h4>
+          <p>Unlock mystery loot every Friday.</p>
+        </div>
+        <div class="community-item">
+          <h4>Creator Collabs</h4>
+          <p>Build content with featured streamers.</p>
+        </div>
+        <div class="community-item">
+          <h4>Global Leaderboards</h4>
+          <p>Track your progress worldwide.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <a class="logo" href="#top"><img src="Gamify.gif" alt="Gamify" class="logo-img" /><span>Gamify</span></a>
+        <p>Level up your playtime with immersive, instant gaming.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h5>Platform</h5>
+          <a href="#games">Games</a>
+          <a href="#features">Features</a>
+          <a href="#tournaments">Tournaments</a>
+        </div>
+        <div>
+          <h5>Company</h5>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div>
+          <h5>Support</h5>
+          <a href="#">Help Center</a>
+          <a href="#">Community</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Gamify. All rights reserved.</span>
+      <div class="socials">
+        <a href="#" aria-label="Twitter">Tw</a>
+        <a href="#" aria-label="YouTube">Yt</a>
+        <a href="#" aria-label="Discord">Di</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
