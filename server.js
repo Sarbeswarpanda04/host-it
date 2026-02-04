@@ -16,10 +16,12 @@ if (!fs.existsSync(SITES_DIR)) {
 app.use(express.static(PUBLIC_DIR));
 app.use("/sites", express.static(SITES_DIR));
 
+const sanitizeSiteName = (value) => value.replace(/[^a-zA-Z0-9_-]/g, "");
+
 const storage = multer.diskStorage({
   destination: (req, file, cb) => {
     const rawName = String(req.body.siteName || "").trim();
-    const safeName = rawName.replace(/[^a-zA-Z0-9-_]/g, "");
+    const safeName = sanitizeSiteName(rawName);
 
     if (!safeName) {
       return cb(new Error("Invalid site name"));
@@ -41,7 +43,7 @@ const upload = multer({
 
 app.post("/upload", upload.array("files"), (req, res) => {
   const rawName = String(req.body.siteName || "").trim();
-  const safeName = rawName.replace(/[^a-zA-Z0-9-_]/g, "");
+  const safeName = sanitizeSiteName(rawName);
 
   if (!safeName) {
     return res.status(400).json({ error: "Invalid site name" });
